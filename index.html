@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Constructora Avello</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Constructora Avello</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section id="inicio" class="hero">
+    <h2>Construimos tu futuro con calidad y confianza</h2>
+    <p>Proyectos residenciales y comerciales en Santiago</p>
+    <button onclick="scrollToContact()">Solicitar Cotización</button>
+</section>
+
+<section id="servicios">
+    <h2>Nuestros Servicios</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Construcción de Casas</h3>
+            <p>Diseño y ejecución completa de viviendas.</p>
+        </div>
+        <div class="card">
+            <h3>Remodelaciones</h3>
+            <p>Modernización y ampliación de espacios.</p>
+        </div>
+        <div class="card">
+            <h3>Proyectos Comerciales</h3>
+            <p>Oficinas y estructuras industriales.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contáctanos</h2>
+    <form>
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo" required>
+        <textarea placeholder="Mensaje"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Constructora Avello - Todos los derechos reservados</p>
+</footer>
+
+<script>
+function scrollToContact(){
+    document.getElementById("contacto").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+
+</body>
+</html>
