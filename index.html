@@ -1,66 +1,100 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title>Constructora Avello</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <title>Constructora NovaBuild</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header>
-    <h1>Constructora Avello</h1>
-    <nav>
-        <a href="#inicio">Inicio</a>
+  <header>
+    <div class="container">
+      <h1>NovaBuild Constructora</h1>
+      <nav>
         <a href="#servicios">Servicios</a>
         <a href="#proyectos">Proyectos</a>
         <a href="#contacto">Contacto</a>
-    </nav>
-</header>
-
-<section id="inicio" class="hero">
-    <h2>Construimos tu futuro con calidad y confianza</h2>
-    <p>Proyectos residenciales y comerciales en Santiago</p>
-    <button onclick="scrollToContact()">Solicitar Cotización</button>
-</section>
-
-<section id="servicios">
-    <h2>Nuestros Servicios</h2>
-    <div class="cards">
-        <div class="card">
-            <h3>Construcción de Casas</h3>
-            <p>Diseño y ejecución completa de viviendas.</p>
-        </div>
-        <div class="card">
-            <h3>Remodelaciones</h3>
-            <p>Modernización y ampliación de espacios.</p>
-        </div>
-        <div class="card">
-            <h3>Proyectos Comerciales</h3>
-            <p>Oficinas y estructuras industriales.</p>
-        </div>
+      </nav>
     </div>
-</section>
+  </header>
 
-<section id="contacto">
-    <h2>Contáctanos</h2>
-    <form>
-        <input type="text" placeholder="Nombre" required>
-        <input type="email" placeholder="Correo" required>
-        <textarea placeholder="Mensaje"></textarea>
-        <button type="submit">Enviar</button>
-    </form>
-</section>
+  <section class="hero">
+    <div class="container">
+      <h2>Construimos el futuro que imaginas</h2>
+      <p>Especialistas en construcción residencial, comercial y remodelaciones.</p>
+      <a href="#contacto" class="btn-primary">Solicitar Cotización</a>
+    </div>
+  </section>
 
-<footer>
-    <p>© 2026 Constructora Avello - Todos los derechos reservados</p>
-</footer>
+  <section id="servicios" class="section">
+    <div class="container">
+      <h2>Nuestros Servicios</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Casas Nuevas</h3>
+          <p>Construcción llave en mano con materiales de alta calidad.</p>
+        </div>
+        <div class="card">
+          <h3>Remodelaciones</h3>
+          <p>Modernizamos y ampliamos espacios existentes.</p>
+        </div>
+        <div class="card">
+          <h3>Proyectos Comerciales</h3>
+          <p>Desarrollo de oficinas, locales y estructuras industriales.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<script>
-function scrollToContact(){
-    document.getElementById("contacto").scrollIntoView({behavior:"smooth"});
-}
-</script>
+  <section id="proyectos" class="section bg-light">
+    <div class="container">
+      <h2>Proyectos Destacados</h2>
+      <div class="projects">
+        <div class="project">
+          <h3>Residencial Los Pinos</h3>
+          <p>Construcción de 12 viviendas familiares - 2024</p>
+        </div>
+        <div class="project">
+          <h3>Torre Empresarial Central</h3>
+          <p>Edificio corporativo de 8 pisos - 2023</p>
+        </div>
+        <div class="project">
+          <h3>Remodelación Clínica Santa María</h3>
+          <p>Renovación integral área quirúrgica - 2024</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section">
+    <div class="container">
+      <h2>Contáctanos</h2>
+      <p>Habla con nuestro equipo o solicita una cotización personalizada.</p>
+
+      <div class="contact-box">
+        <div>
+          <strong>Email:</strong>
+          contacto@novabuild.cl
+        </div>
+        <div>
+          <strong>Teléfono:</strong>
+          +56 9 4567 8901
+        </div>
+        <div>
+          <strong>Ubicación:</strong>
+          Santiago, Chile
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 NovaBuild Constructora. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
 <script src="//code.tidio.co/znreifshiauxyydsryfw5gmbzyekdzts.js" async></script>
 
 </body>
